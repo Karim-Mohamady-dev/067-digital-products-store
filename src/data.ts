@@ -1,6 +1,6 @@
 export type Spec = { labelEn: string; labelAr: string; valueEn: string; valueAr: string }
 export type Product = {
-  id: string; category: string; icon: string; color: string; price: number; oldPrice?: number
+  id: string; category: string; icon: string; color: string; image: string; price: number; oldPrice?: number
   nameEn: string; nameAr: string; descEn: string; descAr: string
   rating: number; reviews: number; stock: number; badge?: string
   specs: Spec[]; extra?: Record<string, string>
@@ -15,6 +15,7 @@ export const PRODUCTS: Product[] = [
     "category": "templates",
     "icon": "Layout",
     "color": "#6C4CF1",
+    "image": "https://images.pexels.com/photos/3747070/pexels-photo-3747070.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 449.37,
     "nameEn": "Notion life planner",
     "nameAr": "مخطط الحياة في نوشن",
@@ -59,6 +60,7 @@ export const PRODUCTS: Product[] = [
     "category": "templates",
     "icon": "FileText",
     "color": "#6C4CF1",
+    "image": "https://images.pexels.com/photos/1006293/pexels-photo-1006293.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 299.63,
     "nameEn": "Modern resume kit",
     "nameAr": "طقم سيرة ذاتية حديث",
@@ -102,6 +104,7 @@ export const PRODUCTS: Product[] = [
     "category": "assets",
     "icon": "Palette",
     "color": "#3E63DD",
+    "image": "https://images.pexels.com/photos/34140/pexels-photo.jpg?cs=tinysrgb&dpr=1&w=500",
     "price": 799.91,
     "nameEn": "Soft UI kit",
     "nameAr": "طقم واجهات سوفت",
@@ -146,6 +149,7 @@ export const PRODUCTS: Product[] = [
     "category": "ebooks",
     "icon": "BookOpen",
     "color": "#0E7C6B",
+    "image": "https://images.pexels.com/photos/8569471/pexels-photo-8569471.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 349.29,
     "nameEn": "Start your first shop",
     "nameAr": "ابدأ متجرك الأول",
@@ -190,6 +194,7 @@ export const PRODUCTS: Product[] = [
     "category": "assets",
     "icon": "Camera",
     "color": "#B4552D",
+    "image": "https://images.pexels.com/photos/700460/pexels-photo-700460.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 599.47,
     "nameEn": "Golden hour presets",
     "nameAr": "إعدادات الساعة الذهبية",
@@ -233,6 +238,7 @@ export const PRODUCTS: Product[] = [
     "category": "assets",
     "icon": "Sparkle",
     "color": "#7A5C8A",
+    "image": "https://images.pexels.com/photos/15717260/pexels-photo-15717260/free-photo-of-laptops-on-desk-in-dark.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 249.83,
     "nameEn": "Hand drawn icon pack",
     "nameAr": "حزمة أيقونات مرسومة",
@@ -277,6 +283,7 @@ export const PRODUCTS: Product[] = [
     "category": "templates",
     "icon": "FileText",
     "color": "#6C4CF1",
+    "image": "https://images.pexels.com/photos/669228/pexels-photo-669228.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 199.71,
     "nameEn": "Freelance invoice set",
     "nameAr": "طقم فواتير للمستقلين",
@@ -320,6 +327,7 @@ export const PRODUCTS: Product[] = [
     "category": "templates",
     "icon": "Presentation",
     "color": "#3E63DD",
+    "image": "https://images.pexels.com/photos/923307/pexels-photo-923307.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 399.11,
     "nameEn": "Pitch deck starter",
     "nameAr": "عرض تقديمي للمستثمرين",
@@ -364,6 +372,7 @@ export const PRODUCTS: Product[] = [
     "category": "ebooks",
     "icon": "MusicNote",
     "color": "#0E7C6B",
+    "image": "https://images.pexels.com/photos/67112/pexels-photo-67112.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 279.59,
     "nameEn": "Music theory basics",
     "nameAr": "أساسيات النظرية الموسيقية",
@@ -407,6 +416,7 @@ export const PRODUCTS: Product[] = [
     "category": "assets",
     "icon": "FilmStrip",
     "color": "#B4552D",
+    "image": "https://images.pexels.com/photos/12883029/pexels-photo-12883029.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 649.23,
     "nameEn": "Cinematic mockup pack",
     "nameAr": "حزمة موك أب سينمائية",
@@ -451,6 +461,7 @@ export const PRODUCTS: Product[] = [
     "category": "templates",
     "icon": "Layout",
     "color": "#6C4CF1",
+    "image": "https://images.pexels.com/photos/5208319/pexels-photo-5208319.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 329.87,
     "nameEn": "Monthly budget sheet",
     "nameAr": "جدول ميزانية شهرية",
@@ -494,6 +505,7 @@ export const PRODUCTS: Product[] = [
     "category": "ebooks",
     "icon": "BookOpen",
     "color": "#0E7C6B",
+    "image": "https://images.pexels.com/photos/17894539/pexels-photo-17894539/free-photo-of-sunset-sunlight-over-trees-in-forest.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 419.41,
     "nameEn": "Photography field notes",
     "nameAr": "ملاحظات التصوير الميدانية",
